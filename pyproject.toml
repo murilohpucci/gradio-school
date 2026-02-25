@@ -1,0 +1,11 @@
+[project]
+name = "school"
+version = "2020.0.0"
+
+[tool.pyright]
+venvPath = "."
+venvName = ".venv"
+pythonVersion = "3.11"
+typeCheckingMode = "basic"   # "off", "basic", "standard", "strict"
+reportMissingImports = true
+reportMissingTypeStubs = false
